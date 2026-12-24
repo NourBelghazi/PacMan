@@ -4,6 +4,8 @@ A faithful **Pac-Man clone developed in Java using Swing**, featuring all classi
 
 ---
 
+**[Play it in your browser](https://nourbelghazi.github.io/games/pacman/index.html)**
+
 ## 📷 Preview
 
 <img width="755" height="877" alt="image" src="https://github.com/user-attachments/assets/13968b4c-4309-4f0a-aaf3-c7591eb200aa" />
@@ -65,7 +67,7 @@ A faithful **Pac-Man clone developed in Java using Swing**, featuring all classi
 ### 1️⃣ Clone the repository
 
 ```
-git clone git@github.com:NourBelghazi/Pacman-in-Java.git
+git clone git@github.com:NourBelghazi/PacMan.git
 ```
 
 ### 2️⃣ IntelliJ IDEA
